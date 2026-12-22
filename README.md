@@ -164,7 +164,7 @@ A hierarchy designed from first principles will miss things. Lingua Naturae deri
 ## Roadmap
 
 1. **Tools.** Identifiers, validation, releases and migration, and building on another's schema.
-2. **Fungi.** A reference schema for macrofungi, built from current knowledge.
+2. **Fungi.** A reference schema for fungi, built from current knowledge.
 3. **Method.** Published, so other fields can repeat it.
 4. **Extensions.** The first working groups build on the reference schema.
 5. **A second domain.** Another group of organisms, to show that the approach is general.

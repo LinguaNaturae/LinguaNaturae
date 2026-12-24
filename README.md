@@ -28,16 +28,18 @@ There are formats for descriptions, and there are shared vocabularies. What they
 
 ## From words to data
 
-Take one sentence of the description of a mushroom: "The cap of *Amanita muscaria* is red to orange, with a diameter of 10–20 cm when mature." In Lingua Naturae it becomes two statements, each giving one value to one property.
+Take one sentence of the description of a mushroom: "The cap of *Amanita muscaria* is bright red, 5–30 cm across and, when mature, plate-like." In Lingua Naturae it becomes three statements, each giving one value to one property.
 
 ```mermaid
 flowchart TB
     T["Amanita muscaria"] --> CAP["Cap"]
     CAP --> C["color"]
-    C --> O["span: red to orange"]
+    C --> O["term: bright red"]
     CAP --> D["diameter"]
-    D --> R["range: 10–20 cm"]
-    D --> Q["condition: when mature"]
+    D --> R["range: 5–30 cm"]
+    CAP --> S["shape"]
+    S --> P["term: plate-like"]
+    S --> Q["condition: when mature"]
 ```
 
 - **A description is a hierarchy.** The thing described has parts, such as cap and stem; the parts have properties, such as color or diameter. You can describe a whole species or one single specimen, one old oak or the oak as a species, and the two are kept apart.
@@ -46,7 +48,7 @@ flowchart TB
 
 | You want to say | For example |
 |---|---|
-| a number with its unit | 10–20 cm; whoever measured in inches keeps inches, and the two can be compared |
+| a number with its unit | 5–30 cm; whoever measured in inches keeps inches, and the two can be compared |
 | a span or a range | red to orange; three to five |
 | how often | usually; rarely seven |
 | under which condition | when mature; only when young |
@@ -110,7 +112,7 @@ flowchart LR
 - **Take a new version when you are ready.** When they give out a new version, you first see what would change for you. You take it when you are ready, and your work moves along.
 - **Give back.** You offer your part to those you build on. If they take it in, you are credited, and everybody who builds on them gets it too. If they say no, or never answer, your work stays as valid as it was. Whoever wants to go a different way continues under a name of their own.
 - **Built from modules.** A structure, its data, units and places are each a module of their own, and you put together the ones you need.
-- **An authority for each field.** Each field is in the hands of those who know it, usually an institution or a society, who decide how it is described. An authority can hand a part to specialists: the authority for trees can leave tree diseases to plant pathologists, who then keep that part under the rules of the field. An official catalog lists the modules that have been checked, checks them again from time to time, and shows which come from the authority for their field.
+- **An authority for each field.** Each field can be in the hands of those who know it, usually an institution or a society, who decide how it is described. Where a field has no authority, anybody can begin and connect the work to one afterwards. An authority can hand a part to specialists: the authority for trees can leave tree diseases to plant pathologists, who then keep that part under the rules of the field. An official catalog lists the modules that have been checked, checks them again from time to time, and shows which come from the authority for their field.
 
 ```mermaid
 flowchart BT
